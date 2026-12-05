@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:12:43.909372",
+  "generated_at": "2026-12-05T22:42:45.543774",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 8,
@@ -174,6 +174,131 @@
           "zone": 1,
           "training_load": 133.9,
           "decoupling": -4.531103
+        }
+      ]
+    },
+    {
+      "activity_id": "i218807365",
+      "date": "2026-12-05",
+      "type": "Ride",
+      "name": "Montgomery County Road Cycling",
+      "interval_summary": [
+        "1x 3m7s 310w",
+        "1x 1m52s 325w",
+        "1x 3m48s 308w",
+        "1x 63s 358w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2713,
+          "avg_power": 192,
+          "max_power": 464,
+          "avg_hr": 141,
+          "max_hr": 170,
+          "avg_cadence": 76.69407,
+          "zone": 2,
+          "training_load": 33.13555,
+          "decoupling": -14.400679
+        },
+        {
+          "type": "WORK",
+          "label": "187s@310w79rpm",
+          "duration_secs": 187,
+          "avg_power": 310,
+          "max_power": 438,
+          "avg_hr": 164,
+          "max_hr": 171,
+          "avg_cadence": 79.22995,
+          "zone": 4,
+          "training_load": 4.5543685,
+          "decoupling": 6.5756855
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 260,
+          "avg_power": 216,
+          "max_power": 438,
+          "avg_hr": 155,
+          "max_hr": 168,
+          "avg_cadence": 89.215385,
+          "zone": 2,
+          "training_load": 3.6937456,
+          "decoupling": -11.128277
+        },
+        {
+          "type": "WORK",
+          "label": "112s@325w83rpm",
+          "duration_secs": 112,
+          "avg_power": 325,
+          "max_power": 393,
+          "avg_hr": 161,
+          "max_hr": 169,
+          "avg_cadence": 82.875,
+          "zone": 4,
+          "training_load": 2.7988286,
+          "decoupling": 8.316595
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3580,
+          "avg_power": 232,
+          "max_power": 509,
+          "avg_hr": 148,
+          "max_hr": 173,
+          "avg_cadence": 83.52998,
+          "zone": 2,
+          "training_load": 34.21207
+        },
+        {
+          "type": "WORK",
+          "label": "228s@308w87rpm",
+          "duration_secs": 228,
+          "avg_power": 308,
+          "max_power": 396,
+          "avg_hr": 161,
+          "max_hr": 168,
+          "avg_cadence": 87.22807,
+          "zone": 4,
+          "training_load": 5.44562,
+          "decoupling": 5.735523
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 923,
+          "avg_power": 272,
+          "max_power": 562,
+          "avg_hr": 164,
+          "max_hr": 170,
+          "avg_cadence": 93.28711,
+          "zone": 3,
+          "training_load": 18.590195,
+          "decoupling": 5.1788225
+        },
+        {
+          "type": "WORK",
+          "label": "63s@358w81rpm",
+          "duration_secs": 63,
+          "avg_power": 358,
+          "max_power": 523,
+          "avg_hr": 162,
+          "max_hr": 171,
+          "avg_cadence": 80.79365,
+          "zone": 5,
+          "training_load": 1.9016346,
+          "decoupling": 14.601995
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 20167,
+          "avg_power": 204,
+          "max_power": 630,
+          "avg_hr": 145,
+          "max_hr": 172,
+          "avg_cadence": 73.93134,
+          "zone": 2,
+          "training_load": 210.27225,
+          "decoupling": 6.5414963
         }
       ]
     }
