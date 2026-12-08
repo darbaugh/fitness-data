@@ -1,82 +1,9 @@
 {
-  "generated_at": "2026-12-07T11:54:34.158717",
+  "generated_at": "2026-12-08T02:02:03.723015",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 8,
   "activities": [
-    {
-      "activity_id": "i216302325",
-      "date": "2026-11-29",
-      "type": "Ride",
-      "name": "Montgomery County Road Cycling",
-      "interval_summary": [
-        "2x 3m12s 264w"
-      ],
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 2882,
-          "avg_power": 187,
-          "max_power": 460,
-          "avg_hr": 126,
-          "max_hr": 144,
-          "avg_cadence": 71.69885,
-          "zone": 2,
-          "training_load": 31.881763,
-          "decoupling": -3.552794
-        },
-        {
-          "type": "WORK",
-          "label": "192s@264w82rpm",
-          "duration_secs": 200,
-          "avg_power": 252,
-          "max_power": 316,
-          "avg_hr": 134,
-          "max_hr": 141,
-          "avg_cadence": 76.145,
-          "zone": 3,
-          "training_load": 3.2140088,
-          "decoupling": 2.745398
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 5957,
-          "avg_power": 203,
-          "max_power": 419,
-          "avg_hr": 128,
-          "max_hr": 146,
-          "avg_cadence": 76.58507,
-          "zone": 2,
-          "training_load": 61.767956,
-          "decoupling": -0.6669713
-        },
-        {
-          "type": "WORK",
-          "label": "192s@264w82rpm",
-          "duration_secs": 183,
-          "avg_power": 275,
-          "max_power": 349,
-          "avg_hr": 145,
-          "max_hr": 151,
-          "avg_cadence": 88.76503,
-          "zone": 3,
-          "training_load": 3.5300925,
-          "decoupling": 9.7934
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 18560,
-          "avg_power": 179,
-          "max_power": 597,
-          "avg_hr": 130,
-          "max_hr": 155,
-          "avg_cadence": 70.059746,
-          "zone": 1,
-          "training_load": 133.9,
-          "decoupling": -4.531103
-        }
-      ]
-    },
     {
       "activity_id": "i218807365",
       "date": "2026-12-05",
