@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:24:47.413521",
+  "generated_at": "2026-12-11T04:35:35.456850",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 8,
@@ -277,6 +277,80 @@
           "zone": 2,
           "training_load": 50.46584,
           "decoupling": -0.45105332
+        }
+      ]
+    },
+    {
+      "activity_id": "i221094107",
+      "date": "2026-12-10",
+      "type": "VirtualRide",
+      "name": "Zwift - Pacer Group Ride with Jacques",
+      "interval_summary": [
+        "1x 15m22s 309w",
+        "1x 5m21s 303w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 904,
+          "avg_power": 195,
+          "max_power": 340,
+          "avg_hr": 113,
+          "max_hr": 152,
+          "avg_cadence": 77.625,
+          "zone": 2,
+          "training_load": 8.858296,
+          "decoupling": 39.90436
+        },
+        {
+          "type": "WORK",
+          "label": "922s@309w83rpm",
+          "duration_secs": 922,
+          "avg_power": 309,
+          "max_power": 362,
+          "avg_hr": 171,
+          "max_hr": 176,
+          "avg_cadence": 82.505424,
+          "zone": 4,
+          "training_load": 22.455229,
+          "decoupling": 3.93683
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 451,
+          "avg_power": 185,
+          "max_power": 294,
+          "avg_hr": 151,
+          "max_hr": 170,
+          "avg_cadence": 76.906876,
+          "zone": 2,
+          "training_load": 4.4645596,
+          "decoupling": -1.5137451
+        },
+        {
+          "type": "WORK",
+          "label": "321s@303w81rpm",
+          "duration_secs": 321,
+          "avg_power": 303,
+          "max_power": 373,
+          "avg_hr": 171,
+          "max_hr": 176,
+          "avg_cadence": 80.990654,
+          "zone": 4,
+          "training_load": 7.369146,
+          "decoupling": 7.4208746
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3400,
+          "avg_power": 185,
+          "max_power": 348,
+          "avg_hr": 145,
+          "max_hr": 175,
+          "avg_cadence": 71.96956,
+          "zone": 2,
+          "training_load": 32.112137,
+          "decoupling": -2.3714623
         }
       ]
     }
