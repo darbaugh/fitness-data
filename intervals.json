@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:11:22.545611",
+  "generated_at": "2026-12-30T00:38:59.314346",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 8,
@@ -204,6 +204,80 @@
           "zone": 2,
           "training_load": 45.394157,
           "decoupling": -1.8071525
+        }
+      ]
+    },
+    {
+      "activity_id": "i229674418",
+      "date": "2026-12-29",
+      "type": "Ride",
+      "name": "Montgomery County Road Cycling",
+      "interval_summary": [
+        "1x 9m57s 292w",
+        "1x 10s 543w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 7527,
+          "avg_power": 201,
+          "max_power": 405,
+          "avg_hr": 135,
+          "max_hr": 149,
+          "avg_cadence": 72.7463,
+          "zone": 2,
+          "training_load": 78.24702,
+          "decoupling": -0.6537326
+        },
+        {
+          "type": "WORK",
+          "label": "597s@292w85rpm",
+          "duration_secs": 597,
+          "avg_power": 292,
+          "max_power": 446,
+          "avg_hr": 158,
+          "max_hr": 165,
+          "avg_cadence": 84.50754,
+          "zone": 3,
+          "training_load": 12.984035,
+          "decoupling": 4.768481
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 9156,
+          "avg_power": 205,
+          "max_power": 514,
+          "avg_hr": 139,
+          "max_hr": 160,
+          "avg_cadence": 72.55664,
+          "zone": 2,
+          "training_load": 95.71784,
+          "decoupling": 0.90369785
+        },
+        {
+          "type": "WORK",
+          "label": "10s@543w102rpm",
+          "duration_secs": 10,
+          "avg_power": 543,
+          "max_power": 600,
+          "avg_hr": 143,
+          "max_hr": 146,
+          "avg_cadence": 101.8,
+          "zone": 7,
+          "training_load": 0.11790889,
+          "decoupling": 10.061836
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 5147,
+          "avg_power": 188,
+          "max_power": 657,
+          "avg_hr": 138,
+          "max_hr": 165,
+          "avg_cadence": 67.951645,
+          "zone": 2,
+          "training_load": 50.09237,
+          "decoupling": 2.2675629
         }
       ]
     }
